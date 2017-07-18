@@ -6,9 +6,11 @@ https://github.com/intermine/intermine/issues/1632 is a request to expose search
 
 A requirement is that this is extensible in the future (when other search information needs to be exposed).
 
-There are 2 design alternatives:
+Design alternatives:
 
-## 1. Create a new endpoint to expose this information.  Possibly search/config returning JSON.  Something like
+## 1. Create a new endpoint to expose this information.  
+
+Possibly search/config returning JSON.  Something like
 
 ```
 {
@@ -29,7 +31,34 @@ There are 2 design alternatives:
 **Cons**:
 * One of a number of config exposing endpoints that may be necessary as BlueGenes adds functionality
 
-## 2. Alternatively, search config info could be incorporated into the existing branding/ endpoint.  The name 'branding' is bad but it looks like the "defaults" property may already set a precedent.
+## 2. Create a new endpoint to expose this information but make it general
+
+So other similar config information can be added in the future.  Possibly info/ returning JSON.  Something like
+
+```
+{
+   "properties":{
+     "search":{
+       "facets":[
+         "MRNAExpressionTerm",
+         "Transcript",
+         "Mutagen",
+         "..."
+       ]
+     }
+   }
+}
+```
+
+**Pros**:
+* Endpoint is for general config, which aims to prevent a proliferation of similar endpoints in the future.
+
+**Cons**:
+* branding/ already exists and appears to have precedent for this information.  Having two similar endpoints is not a great thing, though it wouldn't be hard to also serve the branding/ "defaults" key/value pairs on info/
+
+## 3. Alternatively, search config info could be incorporated into the existing branding/ endpoint.  
+
+The name 'branding' is bad but it looks like the "defaults" property may already set a precedent.
 
 Current example:
 

@@ -15,11 +15,18 @@ Possibly search/config returning JSON.  Something like
 ```
 {
    "properties":{
-     "facets":[
-       "MRNAExpressionTerm",
-       "Transcript",
-       "Mutagen",
-       "..."
+     "facets":{
+       "Category":[
+         "MRNAExpressionTerm",
+         "Transcript",
+         "Mutagen",
+         "..."
+       ],
+       "Organism":[
+         "E. coli",
+         "B. subtilis",
+         "..."
+       ]
      ]
    }
 }
@@ -40,10 +47,17 @@ So other similar config information can be added in the future.  Possibly info/ 
    "properties":{
      "search":{
        "facets":[
-         "MRNAExpressionTerm",
-         "Transcript",
-         "Mutagen",
-         "..."
+         "Category":[
+           "MRNAExpressionTerm",
+           "Transcript",
+           "Mutagen",
+           "..."
+         ],
+         "Organism":[
+           "E. coli",
+           "B. subtilis",
+           "..."
+         ]
        ]
      }
    }
@@ -121,10 +135,17 @@ New would be
       },
       "search": {
         "facets": [
-          "MRNAExpressionTerm",
-          "Transcript",
-          "Mutagen",
-          "..."
+          "Category":[
+            "MRNAExpressionTerm",
+            "Transcript",
+            "Mutagen",
+            "..."
+          ],
+          "Organism":[
+            "E. coli",
+            "B. subtilis",
+            "..."
+          ]        
         ]
       },
       "colors":{

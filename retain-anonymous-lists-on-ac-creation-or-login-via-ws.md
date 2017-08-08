@@ -1,9 +1,14 @@
+# Prologue
 Date of creation: 2017-08-08
 
 Status: Pending
 
 # General
 In InterMine's JSP interface, a user can start creating lists anonymously, and on creating a user or logging into their account will retain those lists in their MyMine facility.  This isn't possible yet via webservices, and BlueGenes needs to do it.
+
+This relates to https://github.com/intermine/intermine/issues/1650
+
+See also https://github.com/intermine/intermine/pull/1638
 
 # Scenarios
 ## Scenario A - A user creates lists and then a new account

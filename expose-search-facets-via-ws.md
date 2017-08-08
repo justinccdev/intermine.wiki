@@ -1,6 +1,7 @@
 # Expose search facets on webservice
 
 Date of creation: 2017-07-18
+
 Status: On hold, since the underlying code change (get facet information) would require more work than expected.
 
 https://github.com/intermine/intermine/issues/1632 is a request to expose search facet information via a public endpoint.
